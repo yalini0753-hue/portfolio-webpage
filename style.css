@@ -1,0 +1,113 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #071b3a;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #06142b;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+section {
+    padding: 80px 10%;
+    text-align: center;
+    min-height: 250px;
+}
+
+.home {
+    min-height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #071b3a, #075985);
+}
+
+.home h1 {
+    font-size: 55px;
+    color: #38bdf8;
+    margin: 15px;
+}
+
+.home h2 {
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #071b3a;
+    padding: 12px 25px;
+    margin-top: 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section h1 {
+    color: #38bdf8;
+    margin-bottom: 25px;
+}
+
+section p {
+    line-height: 1.8;
+}
+
+.card {
+    background: #102c50;
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 12px;
+    max-width: 600px;
+}
+
+.card h2 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.skills-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills-list span {
+    background: #075985;
+    padding: 15px 25px;
+    border-radius: 10px;
+}
+
+footer {
+    background: #06142b;
+    text-align: center;
+    padding: 20px;
+}
